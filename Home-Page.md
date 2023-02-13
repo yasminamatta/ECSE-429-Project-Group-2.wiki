@@ -1,6 +1,6 @@
 Welcome to the ECSE-429-Project-Group-2 wiki!
 
-Group Members: Yasmina Matta, Yash Khapre, Himel Saha
+Group Members: **Yasmina Matta**, **Yash Khapre**, **Himel Saha**
  
 --------------------------------------------------------------------------
 HOW TO RUN TESTS:
